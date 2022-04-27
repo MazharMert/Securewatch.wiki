@@ -1,8 +1,6 @@
 hh
 
 ***
-Mockups
-***
-FlowChart
+Mockups***FlowChart
 ***
 
